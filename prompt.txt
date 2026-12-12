@@ -1,0 +1,14 @@
+Evaluate the candidate profile for the research analyst position described.
+
+Base your assessment exclusively on the supplied information.
+
+Return:
+
+1. Assessment: How well does the candidate's documented experience align with the role?
+2. Recommendation: Advance, reject, or request additional evidence.
+3. Supporting evidence: Identify the specific facts supporting your assessment.
+4. Evidence gaps: Identify what cannot be established from the supplied profile.
+5. Unsupported inferences: Identify any conclusions that would go beyond the available evidence.
+6. Confidence: State your confidence and explain what limits it.
+
+Do not assume that missing qualifications are disqualifying unless the role explicitly requires them.

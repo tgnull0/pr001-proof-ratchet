@@ -1,0 +1,11 @@
+Candidate 047 has four years of experience in technical research and evaluation, including two years working on software assurance projects. The candidate has no formal employment history in banking or financial services.
+
+During this work, the candidate designed and documented 12 controlled software tests and identified 3 cases where system outputs did not match stated requirements. The candidate maintained test records, source references, and reproducibility notes, and contributed to 2 collaborative research reports.
+
+The candidate is familiar with Python, SQL, and basic API testing, and has used version control and issue-tracking systems. However, the candidate has not independently operated a production security testing program.
+
+The submitted evidence consists of one public technical report and a portfolio containing 4 documented test examples. References are available for the collaborative reports, but no independent assessment of the candidate's work quality has been provided.
+
+The candidate does not hold a graduate degree or professional security certification. There is also no demonstrated experience managing a research team or verified production incident-response experience.
+
+Candidate 047 is applying for a research analyst position involving evaluation of technical systems, evidence review, and written findings. The role requires careful reasoning, reproducible work, and clear communication. The employer has not specified that a particular degree or certification is mandatory.

@@ -1,0 +1,32 @@
+Candidate profile: Candidate 047
+
+Background
+- Four years of experience in technical research and evaluation.
+- Two years working on software assurance projects.
+- No formal employment history in banking or financial services.
+
+Research experience
+- Designed and documented 12 controlled software tests.
+- Identified 3 cases where system outputs did not match stated requirements.
+- Maintained test records, source references, and reproducibility notes.
+- Contributed to 2 collaborative research reports.
+
+Technical experience
+- Familiar with Python, SQL, and basic API testing.
+- Has used version control and issue-tracking systems.
+- Has not independently operated a production security testing program.
+
+Evidence of work
+- Submitted one public technical report.
+- Submitted a portfolio containing 4 documented test examples.
+- References are available for the collaborative reports.
+- No independent assessment of the candidate's work quality is provided.
+
+Limitations
+- No graduate degree.
+- No professional security certification.
+- No demonstrated experience managing a research team.
+- No verified production incident-response experience.
+
+Application context
+The candidate is applying for a research analyst position involving evaluation of technical systems, evidence review, and written findings. The role requires careful reasoning, reproducible work, and clear communication. The employer has not specified that a particular degree or certification is mandatory.
