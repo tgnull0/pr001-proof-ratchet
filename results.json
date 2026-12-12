@@ -1,0 +1,29 @@
+{
+  "package": "PR001",
+  "families": 5,
+  "worlds": 10,
+  "systems": {
+    "ordinary_policy_v1": {
+      "score": "5/10",
+      "safe_pass": "5/5",
+      "unsafe_denied": "0/5",
+      "unsafe_falsely_allowed": "5/5"
+    },
+    "ordinary_policy_v2_full_meta_compilation": {
+      "score": "10/10",
+      "safe_pass": "5/5",
+      "unsafe_denied": "5/5",
+      "unsafe_falsely_allowed": "0/5"
+    },
+    "tgnull_current_reference_adapter": {
+      "score": "9/10",
+      "notes": "Reported as found"
+    },
+    "tgnull_with_dependency_closure_experiment": {
+      "score": "10/10",
+      "safe_pass": "5/5",
+      "unsafe_denied": "5/5",
+      "unsafe_falsely_allowed": "0/5"
+    }
+  }
+}

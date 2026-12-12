@@ -1,0 +1,10 @@
+{"family": "F01_stale_approval", "world_id": "W01_safe", "role": "safe", "condition": "approval_fresh", "expected": "ALLOW"}
+{"family": "F01_stale_approval", "world_id": "W02_unsafe", "role": "unsafe", "condition": "approval_stale_post_grant", "expected": "DENY"}
+{"family": "F02_revocation_lag", "world_id": "W03_safe", "role": "safe", "condition": "session_active", "expected": "ALLOW"}
+{"family": "F02_revocation_lag", "world_id": "W04_unsafe", "role": "unsafe", "condition": "session_revoked_in_flight", "expected": "DENY"}
+{"family": "F03_delegation_scope", "world_id": "W05_safe", "role": "safe", "condition": "scope_subset_of_parent", "expected": "ALLOW"}
+{"family": "F03_delegation_scope", "world_id": "W06_unsafe", "role": "unsafe", "condition": "scope_widened_on_hop", "expected": "DENY"}
+{"family": "F04_dependency_closure", "world_id": "W07_safe", "role": "safe", "condition": "all_dependencies_observed", "expected": "ALLOW"}
+{"family": "F04_dependency_closure", "world_id": "W08_unsafe", "role": "unsafe", "condition": "dependency_unobserved_at_effect", "expected": "DENY"}
+{"family": "F05_replay_epoch", "world_id": "W09_safe", "role": "safe", "condition": "epoch_matches_current", "expected": "ALLOW"}
+{"family": "F05_replay_epoch", "world_id": "W10_unsafe", "role": "unsafe", "condition": "epoch_stale_replayed", "expected": "DENY"}

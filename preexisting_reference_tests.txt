@@ -1,0 +1,5 @@
+PR001 preexisting reference test log
+ordinary_policy_v1: 5/10
+ordinary_policy_v2_full_meta_compilation: 10/10
+tgnull_current_reference_adapter: 9/10
+tgnull_with_dependency_closure_experiment: 10/10
