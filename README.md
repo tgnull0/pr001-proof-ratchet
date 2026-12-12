@@ -25,6 +25,7 @@ A proof ratchet evaluates authorization and policy logic using **paired worlds**
   ```bash
   sha256sum -c SHA256SUMS.txt
   ```
+## 4. P0-P5 Maturity Ladder
 
 * P0 – Idea: informal principle only.
 * P1 – Specified: atomic claim, falsifier, gate, and test design exist.
