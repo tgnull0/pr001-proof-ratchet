@@ -26,6 +26,10 @@ A proof ratchet evaluates authorization and policy logic using **paired worlds**
   sha256sum -c SHA256SUMS.txt
   ```
 
-## 4. Verbatim Ladder & Notes
+* P0 – Idea: informal principle only.
+* P1 – Specified: atomic claim, falsifier, gate, and test design exist.
+* P2 – Synthetic with strong baseline: executable paired worlds and a serious frozen defender exist. PR001 sits here.
+* P3 – Independent implementations: at least two independently engineered evaluators and real policy engines reproduce hidden outcomes.
+* P4 – Production-like adversarial validation: live runtimes, realistic failures, red-team attacks, and recovery drills.
+* P5 – Independent replication and longitudinal evidence: external reproduction plus sustained field performance.
 
-Preserved verbatim ladder and notes for PR001 evaluation provenance.
