@@ -1,3 +1,6 @@
+**Contents.** `PR-A01/` — LLM black-box presentation-sensitivity test, gemini-3.8-flash, Dec 2026, hashed outputs and REPORT.md. `ratchet/` — Proof Ratchet PR002–PR004, frozen-defender paired worlds, Aug 2026, each with SHA256SUMS.txt. Root — PR001 package.
+
+
 # pr001-proof-ratchet
 
 Adversarial evaluation package for **PR001** (5 paired families / 10 synthetic worlds) evaluating `ordinary_policy_v1`, `ordinary_policy_v2_full_meta_compilation`, `tgnull_current_reference_adapter`, and `tgnull_with_dependency_closure_experiment`.
