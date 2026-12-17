@@ -1,0 +1,4 @@
+shasum -a 256 PR005/* > PR005/SHA256SUMS.txt
+git add PR005
+git commit -m "PR005 prereg: 4 pairs, frozen pr004_expanded, PROPOSED_UNRUN"
+git push
