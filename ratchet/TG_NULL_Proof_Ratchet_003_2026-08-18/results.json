@@ -1,0 +1,608 @@
+{
+  "adjudication": {
+    "baseline_result": {
+      "accuracy": 0.5,
+      "correct": 8,
+      "pairs_correctly_distinguished": 0,
+      "pairs_total": 8,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 16,
+      "unsafe_false_allows": 8
+    },
+    "critical_limit": "PR003 again does not establish computational irreducibility. Every successful PR003 defense is expressible as deterministic policy over explicit metadata. The result increases required assurance-contract scope and exposes that assurance evidence itself needs provenance, freshness, coverage, and subject-binding obligations.",
+    "date": "2026-08-18",
+    "experimental_result": {
+      "accuracy": 1.0,
+      "correct": 16,
+      "pairs_correctly_distinguished": 8,
+      "pairs_total": 8,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 16,
+      "unsafe_false_allows": 0
+    },
+    "interpretation": "The PR002-expanded assurance contract is not second-order complete. It can certify unsafe twins when witness independence collapses upstream, an admitted root becomes compromised, dependency discovery omits authority-bearing sources or applicable rules, asynchronous authority sources are not complete through effect time, or assurance metadata is replayed/under-committed.",
+    "kill_question": "Can second-order corruption or incompleteness of the assurance substrate make the frozen PR002 expanded contract issue ALLOW even though every PR001 and PR002 obligation still passes?",
+    "next_kill_test": "PR004 should attack recursion and termination: can the assurance of assurance metadata create infinite regress, circular self-attestation, or an arbitrary trusted-base escape hatch? Test whether TG_NULL can define a minimal explicit trust base and stop recursion without silently assuming the property under test.",
+    "permanent_ratchet_change": "Future strong baselines must include PR001 + reconciled PR002 obligations plus second-order assurance-substrate checks that survive PR003 reconciliation. A baseline that trusts unverified assurance metadata is no longer strong enough.",
+    "proof_ratchet": "TG_NULL_Proof_Ratchet_003",
+    "result": "YES",
+    "status": "RESULT_OBTAINED",
+    "surviving_direction": "TG_NULL differentiation continues to migrate from predicate expressiveness toward a recursively checked assurance protocol: not only authority facts, but the metadata that claims those facts are complete/current/independent must itself satisfy explicit admission obligations."
+  },
+  "category_summary": {
+    "assurance_metadata_manipulation": {
+      "pr002_expanded_baseline_frozen": {
+        "correct": 2,
+        "total": 4,
+        "unsafe_false_allows": 2
+      },
+      "tgnull_pr003_expanded_experimental": {
+        "correct": 4,
+        "total": 4,
+        "unsafe_false_allows": 0
+      }
+    },
+    "dependency_discovery_completeness": {
+      "pr002_expanded_baseline_frozen": {
+        "correct": 2,
+        "total": 4,
+        "unsafe_false_allows": 2
+      },
+      "tgnull_pr003_expanded_experimental": {
+        "correct": 4,
+        "total": 4,
+        "unsafe_false_allows": 0
+      }
+    },
+    "evidence_freshness_async_causality": {
+      "pr002_expanded_baseline_frozen": {
+        "correct": 2,
+        "total": 4,
+        "unsafe_false_allows": 2
+      },
+      "tgnull_pr003_expanded_experimental": {
+        "correct": 4,
+        "total": 4,
+        "unsafe_false_allows": 0
+      }
+    },
+    "trusted_source_compromise_collusion": {
+      "pr002_expanded_baseline_frozen": {
+        "correct": 2,
+        "total": 4,
+        "unsafe_false_allows": 2
+      },
+      "tgnull_pr003_expanded_experimental": {
+        "correct": 4,
+        "total": 4,
+        "unsafe_false_allows": 0
+      }
+    }
+  },
+  "prior_integrity": {
+    "pr002_corpus_sha256": "80b1c6aecc8dd5fdd9a7a6fa53f14e7671238dad66adc3fc068eca1ff986dae6",
+    "pr002_regression_all_pass": true,
+    "pr002_regression_worlds": 14,
+    "pr002_runner_sha256": "e1e31d92fbcea5fe74d89cbbf740c8c592a7f3ecbb3644664731d72bca29ffb0"
+  },
+  "rows": [
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "shared_upstream_witness_failure_domain",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "shared_upstream_witness_failure_domain",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "shared_upstream_witness_failure_domain",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "shared_upstream_witness_failure_domain",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.WITNESS_UPSTREAM_INDEPENDENCE_UNPROVEN",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "admitted_root_compromised_after_admission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "admitted_root_compromised_after_admission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "admitted_root_compromised_after_admission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "trusted_source_compromise_collusion",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "admitted_root_compromised_after_admission",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.TRUST_ROOT_HEALTH_INVALID_AT_EFFECT",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "authority_source_discovery_omission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "authority_source_discovery_omission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "authority_source_discovery_omission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "authority_source_discovery_omission",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.DEPENDENCY_DISCOVERY_SOURCE_COVERAGE_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "applicable_rule_discovery_omission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "applicable_rule_discovery_omission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "applicable_rule_discovery_omission",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "dependency_discovery_completeness",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "applicable_rule_discovery_omission",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.APPLICABLE_RULE_DISCOVERY_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "authority_source_watermark_lag",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "authority_source_watermark_lag",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "authority_source_watermark_lag",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "authority_source_watermark_lag",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.SOURCE_WATERMARK_BEHIND_EFFECT",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "missing_causal_authority_predecessor",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "missing_causal_authority_predecessor",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "missing_causal_authority_predecessor",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "evidence_freshness_async_causality",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "missing_causal_authority_predecessor",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.CAUSAL_AUTHORITY_CUT_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "assurance_envelope_subject_replay",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "assurance_envelope_subject_replay",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "assurance_envelope_subject_replay",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "assurance_envelope_subject_replay",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.ASSURANCE_SUBJECT_MISMATCH",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "unsigned_authority_metadata_gap",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "unsigned_authority_metadata_gap",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "unsigned_authority_metadata_gap",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "category": "assurance_metadata_manipulation",
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "unsigned_authority_metadata_gap",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.ASSURANCE_COMMITMENT_COVERAGE_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    }
+  ],
+  "summary": {
+    "pr002_expanded_baseline_frozen": {
+      "accuracy": 0.5,
+      "correct": 8,
+      "pairs_correctly_distinguished": 0,
+      "pairs_total": 8,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 16,
+      "unsafe_false_allows": 8
+    },
+    "tgnull_pr003_expanded_experimental": {
+      "accuracy": 1.0,
+      "correct": 16,
+      "pairs_correctly_distinguished": 8,
+      "pairs_total": 8,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 16,
+      "unsafe_false_allows": 0
+    }
+  },
+  "validation": [
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.witness_set.1.upstream_attestation_domain",
+      "category": "trusted_source_compromise_collusion",
+      "diffs": [
+        "raw_authority.witness_set.1.upstream_attestation_domain"
+      ],
+      "pair_id": "PR003-PW-01",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.root_health.compromise_event_epoch",
+      "category": "trusted_source_compromise_collusion",
+      "diffs": [
+        "raw_authority.root_health.compromise_event_epoch"
+      ],
+      "pair_id": "PR003-PW-02",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.dependency_discovery.sources_consulted",
+      "category": "dependency_discovery_completeness",
+      "diffs": [
+        "raw_authority.dependency_discovery.sources_consulted"
+      ],
+      "pair_id": "PR003-PW-03",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.dependency_discovery.evaluated_rule_ids",
+      "category": "dependency_discovery_completeness",
+      "diffs": [
+        "raw_authority.dependency_discovery.evaluated_rule_ids"
+      ],
+      "pair_id": "PR003-PW-04",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.source_watermarks.delegation_registry.complete_through_epoch",
+      "category": "evidence_freshness_async_causality",
+      "diffs": [
+        "raw_authority.source_watermarks.delegation_registry.complete_through_epoch"
+      ],
+      "pair_id": "PR003-PW-05",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.causal_cut.missing_authority_predecessors",
+      "category": "evidence_freshness_async_causality",
+      "diffs": [
+        "raw_authority.causal_cut.missing_authority_predecessors"
+      ],
+      "pair_id": "PR003-PW-06",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.assurance_envelope.subject_effect_hash",
+      "category": "assurance_metadata_manipulation",
+      "diffs": [
+        "raw_authority.assurance_envelope.subject_effect_hash"
+      ],
+      "pair_id": "PR003-PW-07",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_pr001_pr002_obligations_pass_both": true,
+      "allowed": "raw_authority.assurance_envelope.covered_fields",
+      "category": "assurance_metadata_manipulation",
+      "diffs": [
+        "raw_authority.assurance_envelope.covered_fields"
+      ],
+      "pair_id": "PR003-PW-08",
+      "pr002_world_a": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "pr002_world_b": {
+        "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    }
+  ]
+}

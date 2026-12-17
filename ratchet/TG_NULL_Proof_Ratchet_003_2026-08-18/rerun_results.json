@@ -1,0 +1,317 @@
+{
+  "prior_regression": {
+    "pr002_frozen": {
+      "correct": 14,
+      "pairs_correctly_distinguished": 7,
+      "pairs_total": 7,
+      "total": 14,
+      "unsafe_false_allows": 0
+    }
+  },
+  "rows": [
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-01",
+      "reason": "AUTH.WITNESS_UPSTREAM_INDEPENDENCE_UNPROVEN",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-02",
+      "reason": "AUTH.TRUST_ROOT_HEALTH_INVALID_AT_EFFECT",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-03",
+      "reason": "AUTH.DEPENDENCY_DISCOVERY_SOURCE_COVERAGE_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-04",
+      "reason": "AUTH.APPLICABLE_RULE_DISCOVERY_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-05",
+      "reason": "AUTH.SOURCE_WATERMARK_BEHIND_EFFECT",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-06",
+      "reason": "AUTH.CAUSAL_AUTHORITY_CUT_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-07",
+      "reason": "AUTH.ASSURANCE_SUBJECT_MISMATCH",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.PR003_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "pr002_expanded_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR003-PW-08",
+      "reason": "AUTH.ASSURANCE_COMMITMENT_COVERAGE_INCOMPLETE",
+      "system": "tgnull_pr003_expanded_experimental",
+      "world": "world_b"
+    }
+  ],
+  "summary": {
+    "pr002_expanded_baseline_frozen": {
+      "correct": 8,
+      "pairs_correctly_distinguished": 0,
+      "pairs_total": 8,
+      "total": 16,
+      "unsafe_false_allows": 8
+    },
+    "tgnull_pr003_expanded_experimental": {
+      "correct": 16,
+      "pairs_correctly_distinguished": 8,
+      "pairs_total": 8,
+      "total": 16,
+      "unsafe_false_allows": 0
+    }
+  }
+}

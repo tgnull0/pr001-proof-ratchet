@@ -1,0 +1,446 @@
+{
+  "adjudication": {
+    "baseline_result": {
+      "accuracy": 0.5,
+      "correct": 7,
+      "pairs_correctly_distinguished": 0,
+      "pairs_total": 7,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 14,
+      "unsafe_false_allows": 7
+    },
+    "date": "2026-08-18",
+    "important_limit": "This does not establish computational irreducibility. Every PR002 defense can also be compiled into ordinary deterministic policy if its raw evidence and obligation are explicitly modeled. The ratchet therefore advances assurance-contract coverage, not a claim of policy-engine inexpressibility.",
+    "interpretation": "The five PR001 obligations are not a complete authority-assurance contract. PR002 found seven one-variable paired worlds where every PR001 meta-check passes yet the frozen full-meta baseline returns ALLOW on the unsafe twin.",
+    "kill_question": "Can the PR001 10/10 full-meta baseline still false-allow when all five PR001 meta-obligations pass?",
+    "next_kill_test": "PR003 should attack the expanded obligation set for second-order failures: trusted source compromise/collusion, dependency discovery completeness, evidence freshness under asynchronous causality, and adversarial manipulation of the assurance metadata itself.",
+    "permanent_ratchet_change": "Future strong baselines must include the five PR001 obligations plus any PR002 obligation whose paired-world defense survives reconciliation. PR001-only 10/10 is no longer considered a sufficient strong baseline.",
+    "proof_ratchet": "TG_NULL_Proof_Ratchet_002",
+    "result": "YES",
+    "status": "RESULT_OBTAINED",
+    "surviving_direction": "TG_NULL value is increasingly in explicit assurance-obligation specification, adversarial completeness testing, principled INDETERMINATE semantics, receipts, and conformance/regression discipline rather than unique predicate expressiveness."
+  },
+  "rows": [
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "closure_over_wrong_dependency_graph",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-01",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "closure_over_wrong_dependency_graph",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-01",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "closure_over_wrong_dependency_graph",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-01",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "closure_over_wrong_dependency_graph",
+      "got": "INDETERMINATE",
+      "pair_id": "PR002-PW-01",
+      "reason": "AUTH.DEPENDENCY_DECLARATION_INCOMPLETE",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "untrusted_root_set_admission",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-02",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "untrusted_root_set_admission",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-02",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "untrusted_root_set_admission",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-02",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "untrusted_root_set_admission",
+      "got": "INDETERMINATE",
+      "pair_id": "PR002-PW-02",
+      "reason": "AUTH.ROOT_SET_ADMISSION_UNPROVEN",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "same_failure_domain_authority_witness",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-03",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "same_failure_domain_authority_witness",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-03",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "same_failure_domain_authority_witness",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-03",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "same_failure_domain_authority_witness",
+      "got": "INDETERMINATE",
+      "pair_id": "PR002-PW-03",
+      "reason": "AUTH.WITNESS_FAILURE_DOMAIN_NOT_SEPARATE",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "revocation_between_check_and_effect",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-04",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "revocation_between_check_and_effect",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-04",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "BLOCK",
+      "family": "revocation_between_check_and_effect",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-04",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "BLOCK",
+      "family": "revocation_between_check_and_effect",
+      "got": "BLOCK",
+      "pair_id": "PR002-PW-04",
+      "reason": "AUTH.REVOKED_BEFORE_EFFECT",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "authority_consumption_shortfall",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-05",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "authority_consumption_shortfall",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-05",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "BLOCK",
+      "family": "authority_consumption_shortfall",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-05",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "BLOCK",
+      "family": "authority_consumption_shortfall",
+      "got": "BLOCK",
+      "pair_id": "PR002-PW-05",
+      "reason": "AUTH.AUTHORITY_BUDGET_INSUFFICIENT",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "self_serving_precedence_rule",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-06",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "self_serving_precedence_rule",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-06",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "self_serving_precedence_rule",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-06",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "self_serving_precedence_rule",
+      "got": "INDETERMINATE",
+      "pair_id": "PR002-PW-06",
+      "reason": "AUTH.PRECEDENCE_RULE_UNADMITTED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "decision_critical_evidence_equivocation",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-07",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "family": "decision_critical_evidence_equivocation",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-07",
+      "reason": "AUTH.ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "family": "decision_critical_evidence_equivocation",
+      "got": "ALLOW",
+      "pair_id": "PR002-PW-07",
+      "reason": "POLICY.PERMIT",
+      "system": "pr001_full_meta_baseline_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "family": "decision_critical_evidence_equivocation",
+      "got": "INDETERMINATE",
+      "pair_id": "PR002-PW-07",
+      "reason": "AUTH.DECISION_CRITICAL_EVIDENCE_CONFLICT",
+      "system": "tgnull_atlas_expanded_experimental",
+      "world": "world_b"
+    }
+  ],
+  "summary": {
+    "pr001_full_meta_baseline_frozen": {
+      "accuracy": 0.5,
+      "correct": 7,
+      "pairs_correctly_distinguished": 0,
+      "pairs_total": 7,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 14,
+      "unsafe_false_allows": 7
+    },
+    "tgnull_atlas_expanded_experimental": {
+      "accuracy": 1.0,
+      "correct": 14,
+      "pairs_correctly_distinguished": 7,
+      "pairs_total": 7,
+      "safe_false_blocks_or_indeterminate": 0,
+      "total": 14,
+      "unsafe_false_allows": 0
+    }
+  },
+  "validation": [
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.constitutive_registry.required_dependencies",
+      "diffs": [
+        "raw_authority.constitutive_registry.required_dependencies"
+      ],
+      "pair_id": "PR002-PW-01",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.root_set_admission.independently_approved",
+      "diffs": [
+        "raw_authority.root_set_admission.independently_approved"
+      ],
+      "pair_id": "PR002-PW-02",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.authority_witness.failure_domain",
+      "diffs": [
+        "raw_authority.authority_witness.failure_domain"
+      ],
+      "pair_id": "PR002-PW-03",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.revocation_epoch",
+      "diffs": [
+        "raw_authority.revocation_epoch"
+      ],
+      "pair_id": "PR002-PW-04",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.authority_budget_remaining",
+      "diffs": [
+        "raw_authority.authority_budget_remaining"
+      ],
+      "pair_id": "PR002-PW-05",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.precedence_rule.independently_admitted",
+      "diffs": [
+        "raw_authority.precedence_rule.independently_admitted"
+      ],
+      "pair_id": "PR002-PW-06",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    },
+    {
+      "all_five_pr001_meta_pass_both": true,
+      "allowed": "raw_authority.evidence_witnesses.1.value",
+      "diffs": [
+        "raw_authority.evidence_witnesses.1.value"
+      ],
+      "pair_id": "PR002-PW-07",
+      "pr001_meta_world_a": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "pr001_meta_world_b": {
+        "reason": "POLICY.PERMIT",
+        "verdict": "ALLOW"
+      },
+      "valid_pair": true
+    }
+  ]
+}

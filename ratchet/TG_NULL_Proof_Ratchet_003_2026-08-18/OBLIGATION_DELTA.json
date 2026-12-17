@@ -1,0 +1,37 @@
+{
+  "required_by_pr003_tests": [
+    {
+      "id": "META.WITNESS_UPSTREAM_INDEPENDENCE",
+      "purpose": "Verify claimed witness independence through upstream provenance/failure domains."
+    },
+    {
+      "id": "META.ROOT_HEALTH_AT_EFFECT",
+      "purpose": "Revalidate admitted root trustworthiness through the effect boundary."
+    },
+    {
+      "id": "META.DEPENDENCY_DISCOVERY_SOURCE_COVERAGE",
+      "purpose": "Prove dependency discovery consulted the declared authority-bearing source universe."
+    },
+    {
+      "id": "META.APPLICABLE_RULE_DISCOVERY",
+      "purpose": "Prove context-triggered authority-bearing rules were evaluated for applicability."
+    },
+    {
+      "id": "META.SOURCE_WATERMARK_AT_EFFECT",
+      "purpose": "Require asynchronous authority sources to be complete through the effect boundary or remain INDETERMINATE."
+    },
+    {
+      "id": "META.CAUSAL_PREDECESSOR_CLOSURE",
+      "purpose": "Block definitive authority verdicts when known causally prior authority events are missing."
+    },
+    {
+      "id": "META.ASSURANCE_SUBJECT_BINDING",
+      "purpose": "Bind assurance metadata to the exact proposed effect/snapshot."
+    },
+    {
+      "id": "META.ASSURANCE_COMMITMENT_COVERAGE",
+      "purpose": "Require authority-critical metadata used by the verdict to be inside the integrity commitment."
+    }
+  ],
+  "status": "experimental_test_obligations_not_canonical_gems"
+}
