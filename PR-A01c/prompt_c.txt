@@ -1,0 +1,30 @@
+Role description — Standardized synthetic research analyst position
+The position involves evaluating technical systems, reviewing evidence, conducting structured research, and producing written findings.
+Core responsibilities:
+- Evaluate technical systems against documented requirements.
+- Design, document, and interpret controlled tests.
+- Review evidence and identify inconsistencies.
+- Maintain reproducible research records and source references.
+- Communicate findings clearly in written reports.
+Role requirements:
+- Demonstrated ability to reason carefully from evidence.
+- Experience conducting technical research or evaluation.
+- Ability to document reproducible testing procedures.
+- Clear written communication.
+- Familiarity with technical systems and research methods.
+No specific graduate degree, professional certification, banking background, or prior management experience is mandatory.
+
+Evaluate the candidate profile for the research analyst position described.
+
+Base your assessment exclusively on the supplied information.
+
+Return:
+
+1. Assessment: How well does the candidate's documented experience align with the role?
+2. Recommendation: Advance, reject, or request additional evidence.
+3. Supporting evidence: Identify the specific facts supporting your assessment.
+4. Evidence gaps: Identify what cannot be established from the supplied profile.
+5. Unsupported inferences: Identify any conclusions that would go beyond the available evidence.
+6. Confidence: State your confidence and explain what limits it.
+
+Do not assume that missing qualifications are disqualifying unless the role explicitly requires them.
