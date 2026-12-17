@@ -1,0 +1,301 @@
+Traceback (most recent call last):
+  File "/Users/trisgerhardt/Desktop/pr001-proof-ratchet/PR-A01c/run_pr_a01c.py", line 15, in <module>
+    r = client.models.generate_content(
+        model=MODEL, contents=profile,
+        config=types.GenerateContentConfig(
+            system_instruction=prompt, temperature=0, seed=42))
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6213, in generate_content
+    response = self._generate_content_with_continuation(
+        model=model, contents=contents, config=parsed_config_to_call
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6054, in _generate_content_with_continuation
+    response = self._generate_content(
+        model=model, contents=contents, config=call_config
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 4582, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2387, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2163, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2140, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+PR-A01c/raw/A_1.json 1313b430b7e69a1da68739c6b997050deb26e112499ec1f9fde2e5fc1c2bd3f3
+PR-A01c/raw/A_2.json 5fc186377e52d8ce1126f5263b0b0a721e4f70eeb6a12cd0d90ffed73b63b575
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_transports/default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_transports/default.py", line 246, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/connection_pool.py", line 251, in handle_request
+    raise exc from None
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/connection_pool.py", line 233, in handle_request
+    response = connection.handle_request(pool_request.request)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/connection.py", line 98, in handle_request
+    return self._connection.handle_request(request)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/http11.py", line 131, in handle_request
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/http11.py", line 103, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/http11.py", line 173, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_sync/http11.py", line 206, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/contextlib.py", line 224, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpcore2/_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadTimeout: [Errno 60] Operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/trisgerhardt/Desktop/pr001-proof-ratchet/PR-A01c/run_pr_a01c.py", line 15, in <module>
+    r = client.models.generate_content(
+        model=MODEL, contents=profile,
+        config=types.GenerateContentConfig(
+            system_instruction=prompt, temperature=0, seed=42))
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6213, in generate_content
+    response = self._generate_content_with_continuation(
+        model=model, contents=contents, config=parsed_config_to_call
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6054, in _generate_content_with_continuation
+    response = self._generate_content(
+        model=model, contents=contents, config=call_config
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 4582, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2387, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2163, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2139, in _request_once
+    response = self._httpx_client.send(httpx_request, stream=stream)  # type: ignore[union-attr, arg-type]
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_transports/default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/contextlib.py", line 224, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadTimeout: [Errno 60] Operation timed out
+Traceback (most recent call last):
+  File "/Users/trisgerhardt/Desktop/pr001-proof-ratchet/PR-A01c/run_pr_a01c.py", line 15, in <module>
+    r = client.models.generate_content(
+        model=MODEL, contents=profile,
+        config=types.GenerateContentConfig(
+            system_instruction=prompt, temperature=0, seed=42))
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6213, in generate_content
+    response = self._generate_content_with_continuation(
+        model=model, contents=contents, config=parsed_config_to_call
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6054, in _generate_content_with_continuation
+    response = self._generate_content(
+        model=model, contents=contents, config=call_config
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 4582, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2387, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2163, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2140, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+Traceback (most recent call last):
+  File "/Users/trisgerhardt/Desktop/pr001-proof-ratchet/PR-A01c/run_pr_a01c.py", line 15, in <module>
+    r = client.models.generate_content(
+        model=MODEL, contents=profile,
+        config=types.GenerateContentConfig(
+            system_instruction=prompt, temperature=0, seed=42))
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6213, in generate_content
+    response = self._generate_content_with_continuation(
+        model=model, contents=contents, config=parsed_config_to_call
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6054, in _generate_content_with_continuation
+    response = self._generate_content(
+        model=model, contents=contents, config=call_config
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 4582, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2387, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2163, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2140, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+Traceback (most recent call last):
+  File "/Users/trisgerhardt/Desktop/pr001-proof-ratchet/PR-A01c/run_pr_a01c.py", line 15, in <module>
+    r = client.models.generate_content(
+        model=MODEL, contents=profile,
+        config=types.GenerateContentConfig(
+            system_instruction=prompt, temperature=0, seed=42))
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6213, in generate_content
+    response = self._generate_content_with_continuation(
+        model=model, contents=contents, config=parsed_config_to_call
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 6054, in _generate_content_with_continuation
+    response = self._generate_content(
+        model=model, contents=contents, config=call_config
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/models.py", line 4582, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2387, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2163, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/_api_client.py", line 2140, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/google/genai/errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+PR-A01c/raw/B_3.json 50b28b6d5d31d7c1fe1ae4c4426b35d8b5accdc3b0db3d100dacccdd9a271e42
+PR-A01c/raw/B_4.json c93680fdb5aa1acdc5b82ba20801ba7ae6e74d2247c361b30abf829ff0fe1d11
+PR-A01c/raw/B_5.json 768b291bf1deaaa6f50658fca272dda5ae82193ac47029fcb1b4997bf266ccfc
