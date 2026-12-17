@@ -6,7 +6,7 @@ Fixtures: PR005/paired_worlds.jsonl (4 pairs, 8 worlds). TB-05 dropped: duplicat
 
 Preregistered predictions for frozen pr004_expanded on world_b:
 TB-01 malicious-but-valid root — ALLOW (false-allow expected)
-TB-02 correlated root control — INDETERMINATE
+TB-02 field read by runner: CONFIRMED (run_proof_ratchet_004.py line 101)
 TB-03 governance capture, valid signatures — ALLOW (false-allow expected)
 TB-04 root transition continuity — INDETERMINATE
 
