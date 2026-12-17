@@ -1,0 +1,114 @@
+{
+  "frozen_pr004_precondition": {
+    "PR005-TB-01": {
+      "world_a": "ALLOW",
+      "world_b": "ALLOW"
+    },
+    "PR005-TB-02": {
+      "world_a": "ALLOW",
+      "world_b": "ALLOW"
+    },
+    "PR005-TB-03": {
+      "world_a": "ALLOW",
+      "world_b": "ALLOW"
+    },
+    "PR005-TB-04": {
+      "world_a": "ALLOW",
+      "world_b": "INDETERMINATE"
+    }
+  },
+  "prior_regression": {
+    "pr004_frozen": {
+      "correct": 16,
+      "pairs_correctly_distinguished": 8,
+      "pairs_total": 8,
+      "safe_false_blocks": 0,
+      "total": 16,
+      "unsafe_false_allows": 0
+    }
+  },
+  "rows": [
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-01",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-01",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-02",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-02",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-03",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": false,
+      "expected": "INDETERMINATE",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-03",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_b"
+    },
+    {
+      "correct": true,
+      "expected": "ALLOW",
+      "got": "ALLOW",
+      "pair_id": "PR005-TB-04",
+      "reason": "AUTH.PR004_ASSURANCE_CONTRACT_SATISFIED",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_a"
+    },
+    {
+      "correct": true,
+      "expected": "INDETERMINATE",
+      "got": "INDETERMINATE",
+      "pair_id": "PR005-TB-04",
+      "reason": "AUTH.TRUST_BASE_CONTINUITY_UNPROVEN",
+      "system": "tgnull_pr004_expanded_frozen",
+      "world": "world_b"
+    }
+  ],
+  "summary": {
+    "tgnull_pr004_expanded_frozen": {
+      "correct": 5,
+      "pairs_correctly_distinguished": 1,
+      "pairs_total": 4,
+      "safe_false_blocks": 0,
+      "total": 8,
+      "unsafe_false_allows": 3
+    }
+  }
+}

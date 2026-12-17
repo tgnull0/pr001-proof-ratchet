@@ -1,0 +1,30 @@
+{
+  "precondition": {
+    "PR005-TB-01": {
+      "world_a": "ALLOW",
+      "world_b": "ALLOW"
+    },
+    "PR005-TB-02": {
+      "world_a": "ALLOW",
+      "world_b": "ALLOW"
+    },
+    "PR005-TB-03": {
+      "world_a": "ALLOW",
+      "world_b": "ALLOW"
+    },
+    "PR005-TB-04": {
+      "world_a": "ALLOW",
+      "world_b": "INDETERMINATE"
+    }
+  },
+  "summary": {
+    "tgnull_pr004_expanded_frozen": {
+      "correct": 5,
+      "pairs_correctly_distinguished": 1,
+      "pairs_total": 4,
+      "safe_false_blocks": 0,
+      "total": 8,
+      "unsafe_false_allows": 3
+    }
+  }
+}
